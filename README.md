@@ -14,8 +14,12 @@ MotionDarkness adalah web app all-in-one milik Natta yang menyediakan berbagai t
 - Konverter huruf
 - Pengacak pilihan
 - Stopwatch
+- Scan Anime Scene (trace.moe)
+- Benchmark Test
+- Jelajah Anime (AniList)
+- Layanan Wibu
 
-Semua tool berjalan langsung di browser pengguna, sehingga ringan dan tidak membutuhkan backend untuk versi awal ini.
+Sebagian besar tool berjalan langsung di browser pengguna. Scan Anime Scene memakai API trace.moe dan Jelajah Anime memakai API AniList, sehingga versi ini tetap ringan dan tidak membutuhkan backend sendiri.
 
 ## Menjalankan
 
